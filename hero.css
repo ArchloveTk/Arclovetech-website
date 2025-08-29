@@ -1,0 +1,259 @@
+*{
+    padding: 0px;
+    margin: 0%;
+  
+} 
+body{
+   
+    padding: 0px;
+    animation: transIn 0.75s ease ; /* duration timing-function delay iteration-count direction fill-mode;*/
+}
+
+.hero
+{ 
+    padding: 0%;
+    margin-top: 10px;
+& nav ul li a {
+    text-decoration-line: none;
+    color: black;
+
+    &:hover{
+      color: #33EAE9;
+    }
+}
+& nav {
+  
+}
+& nav ul li{ 
+
+    display: inline;
+    text-align: center;
+    padding: 14px 16px;
+    margin-left: 35px;
+    font-size: small;
+    font-family: " proxima-Nov",sans-serif;
+    text-align: center;
+   position: relative;
+   left: 10%;
+   bottom: 80px;
+}
+
+& img{
+    width: 6%;
+    padding-left: 30px;
+    margin: 0%;
+    position: relative;
+    top:35px;
+    right: 8%;
+    
+}
+& .follow {
+    background-color: #33EAE9;
+    width: 14%;
+    height: 10%;
+  padding: 0px;
+  position: relative;
+  left: 78%;
+  bottom: 120px;
+  border-radius: 3%;
+  border: 1px solid black;
+  
+
+& section {
+  & a img {
+    width: 12%;
+    position: relative;
+    top: 30%;
+  }
+
+}
+}
+}
+
+.hero_header{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+
+    & h1 {
+        width: 70%;
+        text-align: left;
+        font-family: "Bebas Neue", serif;
+        font-weight: 400;
+        font-size: 4em;
+        line-height: normal;
+        position: relative;
+        left: 15%;
+        top: 60px;
+        
+
+    }
+
+    & .tagline{
+        position: relative;
+        bottom: 30px;
+    }
+    & .tagline p{
+        font-family: " proxima-Nov",sans-serif;
+        margin-top: 10px;
+        width: 70%;
+        text-align: left;
+        position: relative;
+        left: 15%;
+        top: 60px;
+
+    }
+
+   & .robo{
+    position: relative;
+    & img{
+    width: 35%;
+    box-shadow: #f2efef 5px 5px ;
+    
+    
+  }
+
+  & .d_1{
+    transform:rotate(-45deg);
+    position: relative;
+    top: 130px;
+    right: 150px;
+  }
+  & .d_2{
+    transform:rotate(-45deg);
+    position: relative;
+    bottom: 400px;
+    right: 60px;
+  
+  }
+  & .d_3{
+    transform:rotate(-45deg);
+    position: relative;
+    bottom: 490px;
+    left: 160px;
+    
+  }
+  & .d_4{
+    transform:rotate(-45deg);
+    position: relative;
+    bottom: 70pc;
+    left: 160px;
+    
+    
+  }
+
+  & .d_5{
+    transform:rotate(-45deg);
+    position: relative;
+    bottom: 72pc;
+    left: 350px;
+    
+  }
+
+
+ }
+    & .symbol img{
+        width: 26%;
+        position: relative;
+        left: 41%;
+        top: 80px;
+    }
+
+    & .web {
+        display: grid;
+        grid-template-columns: repeat(2,60% 40%);
+        gap: 0px;
+        background-color: #fff;
+        width: 50%;
+        padding: 10px;
+        border-radius: 2%;
+        border: #33EAE9 1px solid;
+        position: relative;
+        right: 100px;
+        top: 39%;
+
+
+     & .sect1{
+        background-image: url(responsive_17122361.gif);
+        background-size: cover;
+        width: 50%;
+        padding-bottom:70px ;
+        
+        
+
+    }
+
+    & .sect2{
+    
+        & p{
+            font-family: " proxim-Nov",sans-serif;
+            font-weight: 400;
+            font-size: small;
+            text-align: left;
+            width: 180px;
+           font-size: 66%; 
+           position: relative;
+           right: 70px;
+           top: 10px;
+        }
+    }
+
+    }
+    & .graphic {
+        display: grid;
+        grid-template-columns: repeat(2,60% 40%);
+        gap: 0px;
+        background-color: #fff;
+        width: 50%;
+        padding: 10px;
+        border-radius: 2%;
+        border: #33EAE9 1px solid;
+        position: relative;
+        left: 68%;
+        bottom: 80%;
+
+     & .sect{
+        background-image: url(vector_17097930.gif);
+        background-size: cover;
+        width: 50%;
+        padding-bottom:70px ;
+        
+        
+
+    }
+
+    & .sect2{
+    
+        & p{
+            font-family: " proxim-Nov",sans-serif;
+            font-weight: 400;
+            font-size: small;
+            text-align: left;
+            width: 180px;
+           font-size: 66%; 
+           position: relative;
+           right: 70px;
+           top: 10px;
+        }
+    }
+        
+    }
+}
+
+.button{
+    background-color: #33EAE9;
+    padding: 15px;
+    width: fit-content;
+    border-radius: 10px;
+    position: relative;
+    top: 80px;
+    left: 15%;
+    & a {
+        text-decoration-line: none;
+        color: black;
+
+        &:hover{
+            color: #fff;
+
+        }
+    }
+}

@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M7K1N3N5LJ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-M7K1N3N5LJ');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional IT solutions and digital services by A.Tech">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.css" integrity="sha512-KOWhIs2d8WrPgR4lTaFgxI35LLOp5PRki/DxQvb7mlP29YZ5iJ5v8tiLWF7JLk5nDBlgPP1gHzw96cZ77oD7zQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" type="image/png" href="logo.png">
+    <title>Services - A.Tech</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #000000 0%, #2ad5d5 50%, #ffffff 100%);
+            min-height: 100vh;
+        }
+
+        .container1 {
+            min-height: 100vh;
+            position: relative;
+        }
+
+        /* Navigation Styles */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(15px);
+            box-shadow: 0 4px 30px rgba(42, 213, 213, 0.3);
+            z-index: 1000;
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(42, 213, 213, 0.2);
+        }
+
+        nav ul {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            list-style: none;
+        }
+
+        nav ul li:first-child img {
+            height: 40px;
+            width: auto;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #000;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        nav ul li a:hover,
+        nav ul li a.active {
+            background: linear-gradient(45deg, #2ad5d5, #000);
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(42, 213, 213, 0.4);
+        }
+
+        .follow {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .follow section {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .follow img {
+            height: 25px;
+            width: 25px;
+            transition: transform 0.3s ease;
+            filter: brightness(0) saturate(100%) invert(18%) sepia(84%) saturate(7482%) hue-rotate(175deg) brightness(94%) contrast(96%);
+        }
+
+        .follow img:hover {
+            transform: scale(1.2) rotate(360deg);
+        }
+
+        /* Mobile Navigation */
+        #bars {
+            display: none;
+        }
+
+        label[for="bars"] {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: #2ad5d5;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding-top: 120px;
+            text-align: center;
+            color: white;
+            padding-bottom: 3rem;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(0,0,0,0.8) 0%, rgba(42,213,213,0.6) 50%, rgba(255,255,255,0.1) 100%);
+            z-index: -1;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            animation: glowText 2s ease-in-out infinite alternate;
+            background: linear-gradient(45deg, #2ad5d5, #ffffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        @keyframes glowText {
+            from {
+                text-shadow: 0 0 20px rgba(42, 213, 213, 0.5);
+            }
+            to {
+                text-shadow: 0 0 30px rgba(42, 213, 213, 0.8), 0 0 40px rgba(42, 213, 213, 0.6);
+            }
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+
+        /* Services Section */
+        .services-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            border-radius: 30px 30px 0 0;
+            margin-top: -50px;
+            position: relative;
+            z-index: 1;
+            box-shadow: 0 -10px 40px rgba(42, 213, 213, 0.2);
+        }
+
+        .service-card {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 5rem;
+            align-items: center;
+            opacity: 0;
+            transform: translateY(50px);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        .service-card:nth-child(even) {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .service-card:nth-child(even) .service-content {
+            order: 2;
+        }
+
+        .service-card:nth-child(even) .service-image {
+            order: 1;
+        }
+
+        .service-content {
+            padding: 2rem;
+        }
+
+        .service-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, #2ad5d5, #000);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .service-content p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .service-features {
+            list-style: none;
+        }
+
+        .service-features li {
+            padding: 0.5rem 0;
+            color: #555;
+            position: relative;
+            padding-left: 2rem;
+        }
+
+        .service-features li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #2ad5d5;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .service-image {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .service-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 15px 40px rgba(42, 213, 213, 0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .service-image img:hover {
+            transform: scale(1.05) rotateY(5deg);
+        }
+
+        /* CTA Button */
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(45deg, #2ad5d5, #000);
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 1rem;
+            transition: all 0.4s ease;
+            box-shadow: 0 8px 25px rgba(42, 213, 213, 0.4);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.6s;
+        }
+
+        .cta-button:hover::before {
+            left: 100%;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 12px 35px rgba(42, 213, 213, 0.6);
+        }
+
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, #000 0%, #2ad5d5 100%);
+            color: white;
+            padding: 3rem 2rem 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer h1 {
+            color: #2ad5d5;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .footer a {
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer a:hover {
+            color: #2ad5d5;
+        }
+
+        .footer li {
+            list-style: none;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer .icon img {
+            height: 60px;
+            width: auto;
+            margin-bottom: 1rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Service Cards Animation Delays */
+        .service-card:nth-child(1) { animation-delay: 0.1s; }
+        .service-card:nth-child(2) { animation-delay: 0.3s; }
+        .service-card:nth-child(3) { animation-delay: 0.5s; }
+        .service-card:nth-child(4) { animation-delay: 0.7s; }
+        .service-card:nth-child(5) { animation-delay: 0.9s; }
+
+        /* Website Design & Development Plans Section */
+        .plans-section {
+            background: linear-gradient(135deg, #f8f9fa 0%, rgba(42, 213, 213, 0.1) 100%);
+            padding: 5rem 0;
+            margin-top: 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .plans-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(42, 213, 213, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(0, 0, 0, 0.1) 0%, transparent 50%);
+            z-index: 0;
+        }
+
+        .plans-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .plans-title {
+            text-align: center;
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, #2ad5d5, #000);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: titleGlow 3s ease-in-out infinite alternate;
+        }
+
+        @keyframes titleGlow {
+            from {
+                filter: drop-shadow(0 0 10px rgba(42, 213, 213, 0.3));
+            }
+            to {
+                filter: drop-shadow(0 0 20px rgba(42, 213, 213, 0.6));
+            }
+        }
+
+        .plans-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 3rem;
+        }
+
+        .plans-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .plan-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            border-radius: 25px;
+            padding: 2rem;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            border: 2px solid transparent;
+            opacity: 0;
+            transform: translateY(50px) scale(0.9);
+        }
+
+        .plan-card.animate {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+
+        .plan-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 25px 50px rgba(42, 213, 213, 0.3);
+            border: 2px solid rgba(42, 213, 213, 0.5);
+        }
+
+        .plan-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(42, 213, 213, 0.1), rgba(0, 0, 0, 0.05));
+            border-radius: 25px;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            z-index: -1;
+        }
+
+        .plan-card:hover::before {
+            opacity: 1;
+        }
+
+        .plan-card.featured {
+            border: 2px solid #2ad5d5;
+            transform: scale(1.05);
+            background: linear-gradient(135deg, rgba(42, 213, 213, 0.05), rgba(255, 255, 255, 0.95));
+        }
+
+        .plan-card.featured:hover {
+            transform: scale(1.08) translateY(-15px);
+        }
+
+        .plan-card.sme {
+            border: 2px solid #000;
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.05), rgba(255, 255, 255, 0.95));
+            position: relative;
+            overflow: hidden;
+        }
+
+        .plan-card.sme::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(42, 213, 213, 0.1), transparent);
+            transform: rotate(45deg);
+            animation: shimmer 3s infinite;
+        }
+
+        @keyframes shimmer {
+            0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+            100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+        }
+
+        .popular-badge, .sme-badge {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(45deg, #2ad5d5, #000);
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            box-shadow: 0 5px 15px rgba(42, 213, 213, 0.4);
+        }
+
+        .sme-badge {
+            background: linear-gradient(45deg, #000, #2ad5d5);
+        }
+
+        .plan-header {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid rgba(42, 213, 213, 0.2);
+        }
+
+        .plan-header h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: #333;
+        }
+
+        .plan-price {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1rem;
+        }
+
+        .plan-price .currency {
+            font-size: 1.2rem;
+            color: #666;
+            align-self: flex-start;
+            margin-top: 0.5rem;
+        }
+
+        .plan-price .amount {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #2ad5d5;
+            margin: 0 0.25rem;
+            text-shadow: 0 0 10px rgba(42, 213, 213, 0.3);
+        }
+
+        .plan-price .period {
+            font-size: 1rem;
+            color: #666;
+            align-self: flex-end;
+            margin-bottom: 0.5rem;
+        }
+
+        .plan-description {
+            color: #666;
+            font-size: 1rem;
+        }
+
+        .plan-features ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .plan-features li {
+            padding: 0.75rem 0;
+            color: #555;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            border-bottom: 1px solid rgba(42, 213, 213, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .plan-features li:hover {
+            color: #2ad5d5;
+            padding-left: 0.5rem;
+        }
+
+        .plan-features li:last-child {
+            border-bottom: none;
+        }
+
+        .plan-features i {
+            color: #2ad5d5;
+            font-size: 0.9rem;
+            width: 16px;
+            text-align: center;
+        }
+
+        .plan-footer {
+            margin-top: 2rem;
+            text-align: center;
+        }
+
+        .plan-button {
+            display: inline-block;
+            background: linear-gradient(45deg, #2ad5d5, #000);
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 8px 25px rgba(42, 213, 213, 0.4);
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .plan-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            transition: left 0.6s;
+        }
+
+        .plan-button:hover::before {
+            left: 100%;
+        }
+
+        .plan-button:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 15px 40px rgba(42, 213, 213, 0.6);
+        }
+
+        .featured .plan-button {
+            background: linear-gradient(45deg, #000, #2ad5d5);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        .featured .plan-button:hover {
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .sme .plan-button {
+            background: linear-gradient(45deg, #2ad5d5, #000, #2ad5d5);
+            background-size: 200% 200%;
+            animation: gradientShift 3s ease infinite;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .plans-note {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            padding: 1.5rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(42, 213, 213, 0.2);
+            margin-top: 2rem;
+            border: 1px solid rgba(42, 213, 213, 0.3);
+        }
+
+        .plans-note p {
+            color: #666;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .plans-note i {
+            color: #2ad5d5;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            label[for="bars"] {
+                display: block;
+            }
+
+            nav ul {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 80px);
+                background: rgba(255, 255, 255, 0.98);
+                flex-direction: column;
+                align-items: center;
+                justify-content: start;
+                padding-top: 2rem;
+                transition: left 0.3s ease;
+            }
+
+            #bars:checked ~ ul {
+                left: 0;
+            }
+
+            nav ul li {
+                margin-bottom: 1rem;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .service-card {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+                text-align: center;
+            }
+
+            .service-card:nth-child(even) .service-content {
+                order: 1;
+            }
+
+            .service-card:nth-child(even) .service-image {
+                order: 2;
+            }
+
+            .services-container {
+                padding: 2rem 1rem;
+            }
+
+            .footer {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .plans-title {
+                font-size: 2.5rem;
+            }
+
+            .plans-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .plan-card.featured, .plan-card.sme {
+                transform: none;
+            }
+
+            .plan-card.featured:hover, .plan-card.sme:hover {
+                transform: translateY(-10px);
+            }
+
+            .plan-price .amount {
+                font-size: 2.5rem;
+            }
+
+            .plans-container {
+                padding: 0 1rem;
+            }
+
+            .plans-note p {
+                flex-direction: column;
+                gap: 0.5rem;
+                text-align: center;
+            }
+        }
+
+        /* Scroll Animation Classes */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <div class="container1">
+        <div class="hero">
+            <nav>
+                <input type="checkbox" id="bars">
+                <label for="bars">
+                    <i class="fa-solid fa-bars"></i>
+                </label>
+                <ul>
+                    <li><img src="ATECHLOGO.png" alt="A.Tech Logo"></li>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="https://archlovesportfolio.pages.dev/">Portfolio</a></li>
+                    <div class="follow">
+                        <section>
+                            <p>Follow Us</p>
+                            <a href="https://www.instagram.com/_a.tech_/"><img src="instagram_1384015.png" alt="Instagram"></a>
+                            <a href="https://www.facebook.com/profile.php?id=61559028852301"><img src="facebook.png" alt="Facebook"></a>
+                            <a href="https://www.tiktok.com/@a.tech15?_t=ZM-8sryV5l0DmX&_r=1"><img src="tiktok_3116491.png" alt="TikTok"></a>
+                        </section>
+                    </div>
+                </ul>
+            </nav>
+            <h1>Our Services</h1>
+            <p>Comprehensive IT solutions tailored to your business needs</p>
+        </div>
+    </div>
+
+    <div class="services-container">
+        <div class="service-card">
+            <div class="service-content">
+                <h2>Website Development</h2>
+                <p>Cross-platform experience on all devices with modern, responsive design and cutting-edge functionality.</p>
+                <ul class="service-features">
+                    <li>Clean, efficient, and well-documented code</li>
+                    <li>HTML, CSS, JavaScript, and modern frameworks like React or Angular</li>
+                    <li>Cross-browser compatibility and mobile responsiveness</li>
+                    <li>Third-party libraries and API integration</li>
+                    <li>Database design and integration for data management</li>
+                    <li>Security, authentication, and authorization protocols</li>
+                    <li>Backend development with Python, Ruby, or PHP</li>
+                    <li>Payment gateways and shipping integrations</li>
+                </ul>
+                <a href="contact.html" class="cta-button">Start Your Project</a>
+            </div>
+            <div class="service-image">
+                <img src="Cross Platform Experience.gif" alt="Website Development">
+            </div>
+        </div>
+
+        <div class="service-card">
+            <div class="service-content">
+                <h2>UX/UI Design</h2>
+                <p>Our UX/UI design services craft seamless and intuitive digital experiences that delight users and drive business success. From user research and wireframing to visual design and prototyping, we offer end-to-end solutions that simplify complexity and amplify user engagement.</p>
+                <ul class="service-features">
+                    <li>User research and persona development</li>
+                    <li>Wireframing and prototyping</li>
+                    <li>Visual design and branding</li>
+                    <li>Responsive and accessible interfaces</li>
+                    <li>User testing and optimization</li>
+                    <li>Design system creation</li>
+                </ul>
+                <a href="contact.html" class="cta-button">Design with Us</a>
+            </div>
+            <div class="service-image">
+                <img src="ui design.png" alt="UX/UI Design">
+            </div>
+        </div>
+
+        <div class="service-card">
+            <div class="service-content">
+                <h2>Digital Marketing</h2>
+                <p>Take your online presence to the next level with our comprehensive digital marketing services. From strategy to execution, we offer tailored solutions to drive brand awareness, engagement, and conversions.</p>
+                <ul class="service-features">
+                    <li>Search Engine Optimization (SEO)</li>
+                    <li>Pay-per-click advertising (PPC)</li>
+                    <li>Social media marketing and management</li>
+                    <li>Email marketing campaigns</li>
+                    <li>Content creation and strategy</li>
+                    <li>Analytics and performance tracking</li>
+                    <li>Lead generation and conversion optimization</li>
+                </ul>
+                <a href="contact.html" class="cta-button">Boost Your Brand</a>
+            </div>
+            <div class="service-image">
+                <img src="Adweek and Criteo - Consumers.gif" alt="Digital Marketing">
+            </div>
+        </div>
+
+        <div class="service-card">
+            <div class="service-content">
+                <h2>Graphic Design</h2>
+                <p>Elevate your visual identity with our graphics design services! Our creative team crafts stunning, effective designs that capture your brand's essence and resonate with your audience.</p>
+                <ul class="service-features">
+                    <li>Logo design and brand identity</li>
+                    <li>Marketing materials and brochures</li>
+                    <li>Digital assets and social media graphics</li>
+                    <li>Print design and packaging</li>
+                    <li>Infographics and data visualization</li>
+                    <li>Brand guidelines and style guides</li>
+                </ul>
+                <a href="contact.html" class="cta-button">Create Your Brand</a>
+            </div>
+            <div class="service-image">
+                <img src="digital poster.gif" alt="Graphic Design">
+            </div>
+        </div>
+
+        <div class="service-card">
+            <div class="service-content">
+                <h2>Web & Email Hosting</h2>
+                <p>Reliable, secure, and high-performance hosting solutions to keep your website and email running smoothly 24/7. Our hosting services ensure fast loading times, maximum uptime, and robust security for your digital presence.</p>
+                <ul class="service-features">
+                    <li>99.9% uptime guarantee with reliable servers</li>
+                    <li>Fast SSD storage and optimized performance</li>
+                    <li>Professional email hosting with custom domains</li>
+                    <li>SSL certificates and advanced security features</li>
+                    <li>Daily backups and disaster recovery</li>
+                    <li>24/7 technical support and monitoring</li>
+                    <li>Scalable hosting plans for growing businesses</li>
+                    <li>Easy-to-use control panel and management tools</li>
+                </ul>
+                <a href="contact.html" class="cta-button">Get Hosting Quote</a>
+            </div>
+            <div class="service-image">
+                <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 15px; padding: 3rem; text-align: center; color: white;">
+                    <i class="fas fa-server" style="font-size: 4rem; margin-bottom: 1rem; opacity: 0.9;"></i>
+                    <h3 style="margin-bottom: 1rem; font-size: 1.5rem;">Reliable Hosting</h3>
+                    <div style="display: flex; justify-content: space-around; margin-top: 2rem;">
+                        <div>
+                            <i class="fas fa-shield-alt" style="font-size: 2rem; margin-bottom: 0.5rem; display: block;"></i>
+                            <small>Secure</small>
+                        </div>
+                        <div>
+                            <i class="fas fa-tachometer-alt" style="font-size: 2rem; margin-bottom: 0.5rem; display: block;"></i>
+                            <small>Fast</small>
+                        </div>
+                        <div>
+                            <i class="fas fa-headset" style="font-size: 2rem; margin-bottom: 0.5rem; display: block;"></i>
+                            <small>24/7 Support</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Website Design & Development Plans Section -->
+    <div class="plans-section">
+        <div class="plans-container">
+            <h2 class="plans-title">Website Design & Development Plans</h2>
+            <p class="plans-subtitle">Choose the perfect website solution for your business needs</p>
+            
+            <div class="plans-grid">
+                <!-- Basic Website Plan -->
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <h3>Basic Website</h3>
+                        <div class="plan-price">
+                            <span class="currency">$</span>
+                            <span class="amount">299</span>
+                            <span class="period">one-time</span>
+                        </div>
+                        <p class="plan-description">Perfect for small businesses and startups</p>
+                    </div>
+                    <div class="plan-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Up to 5 Pages</li>
+                            <li><i class="fas fa-check"></i> Responsive Design</li>
+                            <li><i class="fas fa-check"></i> Contact Form</li>
+                            <li><i class="fas fa-check"></i> Basic SEO Setup</li>
+                            <li><i class="fas fa-check"></i> Social Media Integration</li>
+                            <li><i class="fas fa-check"></i> Mobile Optimization</li>
+                            <li><i class="fas fa-check"></i> 2 Weeks Delivery</li>
+                            <li><i class="fas fa-check"></i> 1 Month Support</li>
+                        </ul>
+                    </div>
+                    <div class="plan-footer">
+                        <a href="contact.html" class="plan-button">Get Started</a>
+                    </div>
+                </div>
+
+                <!-- Business Website Plan -->
+                <div class="plan-card featured">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="plan-header">
+                        <h3>Business Website</h3>
+                        <div class="plan-price">
+                            <span class="currency">$</span>
+                            <span class="amount">599</span>
+                            <span class="period">one-time</span>
+                        </div>
+                        <p class="plan-description">Ideal for growing businesses</p>
+                    </div>
+                    <div class="plan-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Up to 10 Pages</li>
+                            <li><i class="fas fa-check"></i> Custom Design</li>
+                            <li><i class="fas fa-check"></i> Content Management System</li>
+                            <li><i class="fas fa-check"></i> Advanced SEO Optimization</li>
+                            <li><i class="fas fa-check"></i> Contact & Quote Forms</li>
+                            <li><i class="fas fa-check"></i> Google Analytics Setup</li>
+                            <li><i class="fas fa-check"></i> Image Gallery</li>
+                            <li><i class="fas fa-check"></i> 3 Weeks Delivery</li>
+                            <li><i class="fas fa-check"></i> 3 Months Support</li>
+                        </ul>
+                    </div>
+                    <div class="plan-footer">
+                        <a href="contact.html" class="plan-button">Get Started</a>
+                    </div>
+                </div>
+
+                <!-- E-Commerce Website Plan -->
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <h3>E-Commerce Website</h3>
+                        <div class="plan-price">
+                            <span class="currency">$</span>
+                            <span class="amount">999</span>
+                            <span class="period">one-time</span>
+                        </div>
+                        <p class="plan-description">For online stores and product sales</p>
+                    </div>
+                    <div class="plan-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Up to 50 Products</li>
+                            <li><i class="fas fa-check"></i> Shopping Cart System</li>
+                            <li><i class="fas fa-check"></i> Payment Gateway Integration</li>
+                            <li><i class="fas fa-check"></i> Inventory Management</li>
+                            <li><i class="fas fa-check"></i> Customer Accounts</li>
+                            <li><i class="fas fa-check"></i> Order Management</li>
+                            <li><i class="fas fa-check"></i> Email Notifications</li>
+                            <li><i class="fas fa-check"></i> 4 Weeks Delivery</li>
+                            <li><i class="fas fa-check"></i> 6 Months Support</li>
+                        </ul>
+                    </div>
+                    <div class="plan-footer">
+                        <a href="contact.html" class="plan-button">Get Started</a>
+                    </div>
+                </div>
+
+                <!-- Premium Website Plan -->
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <h3>Premium Website</h3>
+                        <div class="plan-price">
+                            <span class="currency">$</span>
+                            <span class="amount">1,499</span>
+                            <span class="period">one-time</span>
+                        </div>
+                        <p class="plan-description">Full-featured enterprise solution</p>
+                    </div>
+                    <div class="plan-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Unlimited Pages</li>
+                            <li><i class="fas fa-check"></i> Custom Web Application</li>
+                            <li><i class="fas fa-check"></i> Database Integration</li>
+                            <li><i class="fas fa-check"></i> Advanced Features</li>
+                            <li><i class="fas fa-check"></i> Multi-language Support</li>
+                            <li><i class="fas fa-check"></i> Performance Optimization</li>
+                            <li><i class="fas fa-check"></i> Security Features</li>
+                            <li><i class="fas fa-check"></i> 6 Weeks Delivery</li>
+                            <li><i class="fas fa-check"></i> 12 Months Support</li>
+                            <li><i class="fas fa-check"></i> Priority Development</li>
+                        </ul>
+                    </div>
+                    <div class="plan-footer">
+                        <a href="contact.html" class="plan-button">Get Started</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="plans-note">
+                <p><i class="fas fa-info-circle"></i> All plans include free consultation, design mockups, revisions, and training on website management</p>
+            </div>
+        </div>
+    </div>
